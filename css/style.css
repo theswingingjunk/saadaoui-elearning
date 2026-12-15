@@ -1,3 +1,11 @@
+:root {
+  --couleur-principale: #1d4ed8;
+  --couleur-texte: #1f2933;
+  --couleur-fond: #f7f9fc;
+  --couleur-carte: #ffffff;
+  --couleur-bordure: #d9e2ec;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,8 +13,8 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  color: #1f2933;
-  background-color: #f7f9fc;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
   line-height: 1.5;
 }
 
