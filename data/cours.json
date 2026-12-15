@@ -1,0 +1,8 @@
+[
+  {"id": 1, "titre": "HTML et CSS — Créer une interface web", "formateur": "Amina Haddad", "categorie": "Développement web", "niveau": "Débutant", "duree": 4, "description": "Structurer une page et la mettre en forme avec des bases solides."},
+  {"id": 2, "titre": "JavaScript — Les fondations", "formateur": "Youssef Benali", "categorie": "Développement web", "niveau": "Débutant", "duree": 6, "description": "Variables, fonctions, événements et manipulation du DOM."},
+  {"id": 3, "titre": "Python pour analyser des données", "formateur": "Sarra Mansouri", "categorie": "Data", "niveau": "Intermédiaire", "duree": 8, "description": "Lire, nettoyer et résumer un jeu de données avec Python."},
+  {"id": 4, "titre": "Tableaux de bord avec des tableurs", "formateur": "Karim Jelassi", "categorie": "Bureautique", "niveau": "Débutant", "duree": 3, "description": "Formules, filtres et graphiques pour suivre une activité."},
+  {"id": 5, "titre": "Design d'interface responsive", "formateur": "Nour Trabelsi", "categorie": "Design", "niveau": "Débutant", "duree": 5, "description": "Organiser l'espace, choisir les couleurs et adapter la page au mobile."},
+  {"id": 6, "titre": "Requêtes SQL utiles au quotidien", "formateur": "Awatef Ben Youssef", "categorie": "Data", "niveau": "Intermédiaire", "duree": 5, "description": "Sélectionner, filtrer et regrouper des informations dans une base."}
+]
