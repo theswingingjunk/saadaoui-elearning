@@ -3,16 +3,25 @@ const filtre = document.getElementById("filtre");
 const recherche = document.getElementById("recherche");
 let tousLesCours = [];
 
+function echapperHtml(valeur) {
+  return String(valeur)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
 function afficherCours(cours) {
   if (!listeCours) return;
   listeCours.innerHTML = cours
     .map(
       (c) => `
       <article class="carte-cours">
-        <h3>${c.titre}</h3>
-        <p>${c.formateur} · ${c.categorie} · ${c.niveau}</p>
-        <p>${c.description}</p>
-        <p>Durée : ${c.duree} h</p>
+        <h3>${echapperHtml(c.titre)}</h3>
+        <p>${echapperHtml(c.formateur)} · ${echapperHtml(c.categorie)} · ${echapperHtml(c.niveau)}</p>
+        <p>${echapperHtml(c.description)}</p>
+        <p>Durée : ${echapperHtml(c.duree)} h</p>
       </article>`
     )
     .join("");
