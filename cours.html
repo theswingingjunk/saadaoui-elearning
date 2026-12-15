@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue des cours — Saadaoui Learning</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">Saadaoui Learning</a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="cours.html" aria-current="page">Catalogue</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="contenu">
+      <h1>Catalogue des cours</h1>
+      <p>Choisissez un cours et suivez-le à votre rythme.</p>
+      <div class="outils-catalogue">
+        <label for="filtre">Catégorie :</label>
+        <select id="filtre">
+          <option value="toutes">Toutes</option>
+          <option value="Développement web">Développement web</option>
+          <option value="Data">Data</option>
+          <option value="Design">Design</option>
+          <option value="Bureautique">Bureautique</option>
+        </select>
+        <label for="recherche">Recherche :</label>
+        <input type="search" id="recherche" placeholder="Titre d'un cours">
+      </div>
+      <div id="liste-cours" class="grille-cours" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer><p>© 2026 Saadaoui Learning — Projet Gestion de Projet</p></footer>
+  <script src="js/progression.js"></script>
+  <script src="js/catalogue.js"></script>
+</body>
+</html>
