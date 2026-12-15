@@ -115,6 +115,14 @@ form {
   font-size: 0.95rem;
 }
 
+.parcours-apprenant {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  background-color: #eef2ff;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 8px;
+}
+
 footer {
   padding: 1.2rem;
   text-align: center;
