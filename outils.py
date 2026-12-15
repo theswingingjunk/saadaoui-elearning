@@ -27,4 +27,4 @@ def calculer_progression(terminees: int, total: int) -> int:
     """Calcule le pourcentage de leçons terminées."""
     if total <= 0:
         return 0
-    return round(terminees * 100 / total)
+    return max(0, min(100, round(terminees * 100 / total)))

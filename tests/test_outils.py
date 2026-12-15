@@ -16,6 +16,9 @@ class TestProgression(unittest.TestCase):
     def test_total_nul(self):
         self.assertEqual(calculer_progression(3, 0), 0)
 
+    def test_depassement_borne_a_cent(self):
+        self.assertEqual(calculer_progression(12, 10), 100)
+
 
 class TestFiltrage(unittest.TestCase):
     def test_filtre_par_categorie(self):
