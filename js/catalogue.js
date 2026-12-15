@@ -18,14 +18,18 @@ function afficherCours(cours) {
     .join("");
 }
 
-function appliquerFiltres() {
-  const terme = (recherche ? recherche.value : "").trim().toLowerCase();
-  const resultat = tousLesCours.filter((c) => {
-    const categorieOk = filtre.value === "toutes" || c.categorie === filtre.value;
-    const rechercheOk = terme === "" || c.titre.toLowerCase().includes(terme);
+function filtrerCours(cours, critere, terme) {
+  const rechercheTexte = terme.trim().toLowerCase();
+  return cours.filter((c) => {
+    const categorieOk = critere === "toutes" || c.categorie === critere;
+    const rechercheOk = rechercheTexte === "" || c.titre.toLowerCase().includes(rechercheTexte);
     return categorieOk && rechercheOk;
   });
-  afficherCours(resultat);
+}
+
+function appliquerFiltres() {
+  const terme = recherche ? recherche.value : "";
+  afficherCours(filtrerCours(tousLesCours, filtre.value, terme));
 }
 
 fetch("data/cours.json")
