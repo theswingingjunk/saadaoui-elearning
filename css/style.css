@@ -121,3 +121,19 @@ footer {
   color: #52606d;
   font-size: 0.9rem;
 }
+
+@media (max-width: 720px) {
+  .entete {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grille-atouts,
+  .grille-cours {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 1.2rem 1rem;
+  }
+}
