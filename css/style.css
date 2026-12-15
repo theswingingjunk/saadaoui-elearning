@@ -115,6 +115,14 @@ form {
   font-size: 0.95rem;
 }
 
+.objectifs-pedagogiques {
+  margin: 1.5rem 0;
+  padding: 1rem 1.2rem;
+  background-color: #ecfdf3;
+  border-left: 4px solid #067647;
+  border-radius: 8px;
+}
+
 .parcours-apprenant {
   margin: 1.5rem 0;
   padding: 1rem 1.2rem;
