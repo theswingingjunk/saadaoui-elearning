@@ -3,7 +3,7 @@ const courriel = document.getElementById("courriel");
 const retour = document.getElementById("retour");
 
 function validerCourriel(valeur) {
-  return valeur.trim().length >= 5;
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valeur.trim());
 }
 
 if (formulaire) {
